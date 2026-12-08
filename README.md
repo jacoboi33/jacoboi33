@@ -85,7 +85,7 @@ A selection of my public repositories, ordered by their latest push. Private wor
 
 <!-- Generated daily by .github/workflows/recent-projects.yml. To add or remove a repo, edit scripts/public-projects.json (public repos only). If the list stops updating, re-enable the workflow in the Actions tab: GitHub pauses schedules after 60 days without repo activity. -->
 <!-- RECENT-PROJECTS:START -->
-- **[bookie2](https://github.com/jacoboi33/bookie2)** — JavaScript · Last push: 2026-12-06
+- **[bookie2](https://github.com/jacoboi33/bookie2)** — JavaScript · Last push: 2026-12-07
 - **[riffload](https://github.com/jacoboi33/riffload)** — Python · Last push: 2026-02-24
 - **[interview-prep](https://github.com/jacoboi33/interview-prep)** — HTML · Last push: 2026-02-19
 - **[asteroids](https://github.com/jacoboi33/asteroids)** — asteroids game in python · Last push: 2025-01-18
